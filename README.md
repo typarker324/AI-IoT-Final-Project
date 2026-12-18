@@ -16,7 +16,7 @@ exported to ONNX, and actuates a relay-controlled pump.
 - `test_soil.py`, `test_dht.py` — sensor bring-up scripts
 - ## Reproducing the headline result
 
-Dataset: `plant_health_data.csv` (Kaggle: https://www.kaggle.com/datasets/...)
+Dataset: `plant_health_data.csv` (Kaggle: https://www.kaggle.com/code/sulaniishara/plant-health-prediction-with-ml/input)
 
 Train (needs pandas, scikit-learn, skl2onnx):
     python3 train.py
@@ -32,4 +32,4 @@ Expected output:
 Inference on the Pi (with cropsense_rf.onnx and feature_order.json):
     python3 -c "from inference import predict_deficit; print(predict_deficit({'Soil_Moisture':25.0,'Ambient_Temperature':23.0,'Humidity':55.0,'Light_Intensity':500.0}))"
 Expected output: a single float (predicted moisture deficit)
-EOF
+
